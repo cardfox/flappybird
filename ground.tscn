@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cfa63tepr07xa"]
+
+[ext_resource type="Script" uid="uid://g1npncsa3y8q" path="res://ground.gd" id="1_t7tip"]
+[ext_resource type="Texture2D" uid="uid://c3slcec6xi6v5" path="res://assets/flap bird (6).png" id="2_t7tip"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t7tip"]
+size = Vector2(1000, 116)
+
+[node name="Ground" type="Area2D" unique_id=346013555]
+z_index = 1
+position = Vector2(0, 904.085)
+script = ExtResource("1_t7tip")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=978995752]
+texture = ExtResource("2_t7tip")
+offset = Vector2(1000, 2.2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2117057399]
+position = Vector2(500, 36)
+shape = SubResource("RectangleShape2D_t7tip")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

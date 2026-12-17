@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cmean6bndhnqw"]
+
+[ext_resource type="Script" uid="uid://ckx0os01vd4y0" path="res://pipe.gd" id="1_78010"]
+[ext_resource type="Texture2D" uid="uid://bicw3k5i0odh5" path="res://assets/flap bird (8).png" id="2_78010"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bepn3"]
+radius = 12.92926
+height = 143.66785
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arayy"]
+size = Vector2(102, 550.75)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_arayy"]
+height = 121.74994
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3wvs"]
+size = Vector2(93.5, 555.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78010"]
+size = Vector2(20, 380.75)
+
+[node name="pipe" type="Area2D" unique_id=1779705317 groups=["pipes"]]
+script = ExtResource("1_78010")
+
+[node name="Lower" type="Sprite2D" parent="." unique_id=88734624]
+position = Vector2(3, 234)
+texture = ExtResource("2_78010")
+offset = Vector2(520, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=452112852]
+position = Vector2(23, 164)
+rotation = -0.6038839
+shape = SubResource("CapsuleShape2D_bepn3")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=909304221]
+position = Vector2(-1, 451.625)
+shape = SubResource("RectangleShape2D_arayy")
+
+[node name="Upper" type="Sprite2D" parent="." unique_id=1084382986]
+position = Vector2(524, 34)
+texture = ExtResource("2_78010")
+offset = Vector2(0, -265)
+flip_v = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1223528909]
+position = Vector2(20, -143)
+rotation = 0.6632251
+shape = SubResource("CapsuleShape2D_arayy")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=625257689]
+position = Vector2(-3, -450.25)
+shape = SubResource("RectangleShape2D_i3wvs")
+
+[node name="ScoreArea" type="Area2D" parent="." unique_id=1657631504]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreArea" unique_id=1537659819]
+position = Vector2(70, 14.625)
+shape = SubResource("RectangleShape2D_78010")
+
+[connection signal="area_shape_entered" from="." to="." method="_on_area_shape_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="ScoreArea" to="." method="_on_score_area_body_exited"]
