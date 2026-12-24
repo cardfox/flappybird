@@ -29,6 +29,14 @@ I had a very very large amount of help from this tutorial:
 
 [https://www.youtube.com/watch?v=9f9t9eiCDAA]
 
+Gameplay images! 2nd one is a bit broken and idk why
+
 ![It's not broken in this one?](gameplayscreenshot2.png)
 
 ![Slightly broken, dw about it](gameplayscreenshot.png)
+
+
+
+Known bugs and issues:
+- ground loop animation is jumpy, as it doesn't switch back cleanly
+- sometimes the elements start off offset by about half the screen, reload the page until it doesn't :p
