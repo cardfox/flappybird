@@ -1,7 +1,7 @@
 # A flappy bird clone, made in Godot!
 
 Find it at:
-![https://cardisticfox.itch.io/flappy-brick]!
+[https://cardisticfox.itch.io/flappy-brick]!
 
 _The screen scaling may be a little broken..._
 
@@ -28,3 +28,5 @@ or something...
 I had a very very large amount of help from this tutorial:
 
 [https://www.youtube.com/watch?v=9f9t9eiCDAA]
+
+![Slightly broken, dw about it](gameplayscreenshot.png)
