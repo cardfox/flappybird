@@ -29,4 +29,6 @@ I had a very very large amount of help from this tutorial:
 
 [https://www.youtube.com/watch?v=9f9t9eiCDAA]
 
+![It's not broken in this one?](gameplayscreenshot2.png)
+
 ![Slightly broken, dw about it](gameplayscreenshot.png)
